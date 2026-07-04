@@ -1,0 +1,6 @@
+{
+  "name": "Smart Haven Gadgets",
+  "description": "Premium eCommerce store for unique imported gadgets and toys. Enjoy amazing deals and direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
